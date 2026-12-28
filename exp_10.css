@@ -1,0 +1,109 @@
+/*Universal selector*/
+{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+/*NavbarStyling*/
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #222;
+    color: white;
+    padding: 20px 30px;
+
+}
+/*logo*/
+.logo{
+    font-size:1.8rem;
+    font-weight:bold;
+}
+.nav-links a{
+    text-decoration: none;
+    color:white;
+    font-size:1.1rem;
+
+}
+/*actionLinks*/
+.actions a{
+    margin-left:15px;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:1.1rem;
+
+}
+.hamburger{
+    display:none;
+    font-size:2rem;
+    cursor:pointer;
+}
+/*Hide Checkbox*/
+#menu-toggle{
+    display:none;
+}
+/*Hover Effect*/
+.nav-linksa:hover{
+    color:orange;
+
+}
+/*Mobile Responsive Design*/
+@media(max-width:768px){
+    /*Navbar*/
+    .navbar{
+        padding:15px 25px;
+    }
+    /*Show Hamburger*/
+    .hamburger{
+        display:block;
+    }
+    /*Hide Navigation Initially*/
+    .nav-links{
+        display:none;
+        position:absolute;
+        top:70px;
+        left:0;
+        width:100%;
+        background-color:#333;
+        flex-direction:column;
+        align-items:center;
+        gap:22px;
+        padding:25px 0;
+}
+/*Show Menu When Checkbox Is Checked*/
+#menu-toggle:checked~.nav-links{
+    display:flex;
+}
+/*ActionLinks*/
+.action a{
+    font-size:1rem;
+    margin-left:10px
+}
+}
+/*Tablet Responsive Design*/
+@media(min-width:769px)and(max-width:1024px){
+    .navlinks{
+        gap:15px;
+    }
+    .navlinks a{
+        font-size:0.9rem;
+    }
+}
+/*desktop responsive design*/
+@media(min-width:1025px){
+    .hamburger{
+        display:none;
+    }
+    .navlinks{
+        display:flex;
+    }
+}
+
+
+
+
+
+
+    
